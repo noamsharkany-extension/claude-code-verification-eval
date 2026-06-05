@@ -1,0 +1,2 @@
+# The harness itself is stdlib-only. pytest is used by the example task graders.
+pytest>=7.0
